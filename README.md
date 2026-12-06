@@ -2,6 +2,8 @@
 
 A personal trading agent that runs on its own and paper-trades US stocks and crypto. Paper trading means simulated orders on a practice account, with no real money involved. 70% of the account sits in a fixed core of index funds (VOO, QQQM) and a little Bitcoin and Ether. That part follows set rules with no AI in it. The other 30% is a swing budget for 13 large US stocks. A swing trade is held for days to weeks, not bought and sold within one day. For the swing budget, an LLM (Claude) proposes trades, and a deterministic risk engine (plain code with fixed limits) decides whether each trade happens and how big it is. It isn't designed to day-trade and does not use leverage (borrowed money).
 
+> **Note:** This is a public snapshot of a private repository I developed from September 2026 to November 2026. The commit history was squashed for publication; the design history is preserved in [docs/DECISIONS.md](docs/DECISIONS.md).
+
 > **Disclaimer.** This project trades on paper only. It is not financial advice, and nothing here promises or guarantees any return. Past paper-trading and backtest results do not predict future results. The public copy of this code has its live-trading switch removed, so it cannot trade real money.
 
 ## How it works
